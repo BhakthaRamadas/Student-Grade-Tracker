@@ -82,3 +82,7 @@ Database or file-based storage can be added in future versions.
 - Add database connectivity.
 - Export student reports.
 - Improve the graphical interface.
+
+## Application Preview
+
+![Student Grade Tracker](screenshots/student-grade-tracker.png)
